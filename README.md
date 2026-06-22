@@ -1,5 +1,9 @@
 # Highway Costs and the Efficient Mix of State and Local Funds
 
+## Contribution
+
+This paper models how state and local governments should share highway capital and operating expenditures across higher- and lower-order roads. Empirical cost functions identify funding combinations that minimize expenditure while balancing state-level scale economies against the bureaucratic and span-of-control costs of centralized management.
+
 This folder records the archive decision for:
 
 David M. Levinson and Bhanu Yerra. (2002). "Highway Costs and the Efficient Mix of State and Local Funds." Transportation Research Record 1812:28-35. https://doi.org/10.3141/1812-04
