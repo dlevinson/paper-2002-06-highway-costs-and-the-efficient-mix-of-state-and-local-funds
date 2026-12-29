@@ -1,4 +1,4 @@
-# Highway Costs and the Efficient Mix of State and Local Funds
+# Highway Costs and Efficient Mix of State and Local Funds
 
 ## Contribution
 
@@ -6,7 +6,7 @@ This paper models how state and local governments should share highway capital a
 
 This folder records the archive decision for:
 
-David M. Levinson and Bhanu Yerra. (2002). "Highway Costs and the Efficient Mix of State and Local Funds." Transportation Research Record 1812:28-35. https://doi.org/10.3141/1812-04
+David M. Levinson and Bhanu Yerra. (2002). "Highway Costs and Efficient Mix of State and Local Funds." Transportation Research Record 1812(1):27-34. https://doi.org/10.3141/1812-04
 
 ## Archive Decision
 
